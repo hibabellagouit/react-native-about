@@ -1,25 +1,33 @@
-# Construire un écran “About” avec View et Text
+📱 Construction d’un écran “About” avec React Native
+🧩 Présentation
 
-## Objectif
+Ce projet est un exercice pratique destiné à se familiariser avec les bases de React Native, notamment la gestion de la mise en page, la typographie et la structuration des composants.
 
-Créer un écran AboutScreen avec les composants de base View et Text.
-Ajouter un AppHeader et un AppFooter génériques.
-Assembler le tout dans App.js avec flex pour gérer la mise en page.
+L’application consiste à créer un écran About en utilisant exclusivement les composants fondamentaux View et Text, afin de comprendre leur fonctionnement et leur rôle dans la construction d’interfaces utilisateur.
 
----
+## 🎯 Objectifs pédagogiques
 
-## Resultat
+Créer un écran AboutScreen avec une structure claire et lisible.
 
-<img width="1852" height="948" alt="image" src="https://github.com/user-attachments/assets/7ff2f789-73f4-45c7-9adf-4f12b2fb7f1c" />
+Mettre en place des composants réutilisables : AppHeader et AppFooter.
 
----
+Organiser l’interface dans le fichier App.js.
 
-## Auteur
+Utiliser Flexbox pour gérer l’alignement, l’espacement et la disposition des éléments.
 
-**Nom :** JARDI Siham
+Améliorer la lisibilité et la maintenabilité du code.
 
-**Cours :**  React Native
+## 🛠️ Technologies utilisées
 
-**Date :** Decembre 2025
+React Native
 
-**Encadré par :** Pr.Mohamed LACHGAR
+Expo
+
+JavaScript
+
+## 🚀 Lancement du projet
+npm install
+npx expo start
+
+<img width="1366" height="728" alt="localhost_8081 - Google Chrome 09_01_2026 13_34_16" src="https://github.com/user-attachments/assets/0ecf132a-5e06-43b9-845b-1946a088bf2c" />
+
